@@ -10,6 +10,13 @@ Inclua o arquivo "main.php" na sua aplicação.
 ### Quarto passo
 Para ter acesso direto a um campo, segue a sintaxe:
 
+`
+<?php
+
+echo $objeto->campo;
+
+`
+
 
 
 
