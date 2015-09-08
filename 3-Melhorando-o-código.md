@@ -4,3 +4,4 @@ Abra uma nova aba no seu navegador, acesse a página principal do projeto (https
 
 ### Faça experiências
 
+Altere valores dos campos, crie formulários, mude as variáveis para receber informações (`$_POST[''];$_GET['']; $_COOKIE[''].....`
