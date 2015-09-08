@@ -10,4 +10,4 @@ Altere valores dos campos, crie formulários, mude as variáveis para receber in
 
 Se você já domina o Github, apenas envie sua contribuição e ignore esta parte da orientação. Se não domina Github, saiba que embora existam muitos tutoriais por aí, o desenvolvedor deste projeto recomenda aprender de uma forma diferente (sem ignorar os tutoriais): 
 
-1) Crie duas contas no Github
+### 1) Crie duas contas no Github
