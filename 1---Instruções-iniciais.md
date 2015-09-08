@@ -13,9 +13,21 @@ Para ter acesso direto a um campo, segue a sintaxe:
 `
 <?php
 
+include "class/tipodecampo.class.php";
+$totais = new  CamposTotaisNFe;
+
 echo $objeto->campo;
 
+?>
 `
+Na prática:
+
+`
+<?php
+include "class/totais.class.php";
+$totais = new  CamposTotaisNFe;
+echo $totais->totalinicio = "<total>"; // Inicia campo referente aos totais
+?>`
 
 
 
