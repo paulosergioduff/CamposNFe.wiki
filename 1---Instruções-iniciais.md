@@ -10,7 +10,10 @@ Inclua o arquivo "main.php" na sua aplicação.
 ### Quarto passo
 Para ter acesso direto a um campo, segue a sintaxe:
 
-`<?php include "class/tipodecampo.class.php"; $totais = new  CamposTotaisNFe; echo $objeto->campo; ?>`
+`<?php include 
+"class/tipodecampo.class.php";
+ $tipodecampo = new  TipoDeCampoNFe;
+ echo $tipodecampo->campo; ?>`
 
 
 Na prática:
