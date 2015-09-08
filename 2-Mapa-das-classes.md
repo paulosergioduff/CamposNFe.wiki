@@ -27,5 +27,9 @@ Cálculos de vários impostos nestes campos guardados nesta classe.
 
 Campos referente a assinatura!
 
+### class/woop.class.php
+
+Uma classe exclusiva para escrita de arquivos, de mesma autoria do projeto CamposNFe. Para mais detalhes: (https://github.com/paulosergioduff/woop)
+
 ### OBS:
 Até o final desta Wiki, não há comprovação na homologação do correto preenchimento dos campos destas classes. O projeto tem o objetivo de servir de melhor manipulação dos campos da NFe, e ser mais facilmente adaptável a legislação de cada estado, para cada desenvolvedor.
